@@ -2,7 +2,7 @@ By default StringCare plugin looks for `strings.xml` files in `src/main/res` fol
 <p align="center"><img width="100%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/schema.png"></p>
 
 With this schema and no configuration defined, only two files will be encrypted at compilation time.
-<p align="center"><img width="60%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/no_config.png"></p>
+<p align="center"><img width="70%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/no_config.png"></p>
 
 StringCare allows to add more folder resources and string files for find strings to hide.
 ```groovy
