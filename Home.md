@@ -1,9 +1,19 @@
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/ic_launcher_round.png"></p>
 
-Welcome to the StringCare plugin's wiki!
+<h3 align="center" style="margin-bottom:30px" vspace="20">StringCare Gradle Plugin</h3>
+ 
+.
+ 
+.
+ 
+[1. Implementation](https://github.com/StringCare/GradlePlugin/wiki/Implementation)
 
+[2. Encrypt](https://github.com/StringCare/GradlePlugin/wiki/Encrypt)
+
+[3. Configuration](https://github.com/StringCare/GradlePlugin/wiki/Configuration)
+  
 StringCare is a group of packages that helps to hide strings of curious developers.
 
-> Every APK (except DexGuard compiled) can be unpacked and inspected in order to find strings, which aren't obfuscated by ProGuard (from DexGuard creators)
-
 Here you can find all information about the Gradle plugin which encrypts your string resources before your APK is compiled.
+ 
+> Every APK (except DexGuard compiled) can be unpacked and inspected in order to find strings, which aren't obfuscated by ProGuard (from DexGuard creators)
