@@ -1,4 +1,4 @@
-<p align="center"><img width="25%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/ic_launcher_round.png"></p>
+<p align="center"><img width="15%" vspace="20" src="https://github.com/StringCare/AndroidPlugin/raw/master/images/ic_launcher_round.png"></p>
 
 Welcome to the AndroidPlugin wiki!
 
