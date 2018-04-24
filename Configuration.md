@@ -21,3 +21,10 @@ stringcare {
     }
 }
 ```
+Enable debug logs if needed:
+```groovy
+apply plugin: StringCare
+stringcare {
+    debug true
+}
+```
