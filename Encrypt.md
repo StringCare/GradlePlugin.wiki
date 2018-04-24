@@ -6,6 +6,11 @@ StringCare will encrypt all string tags with `hidden="true"` as attribute.
     <string name="test_a" hidden="true">%1$s (%2$d)</string>
 </resources>
 ```
+Get encrypted resources by calling:
+```java
+String decrypted = SC.getString(R.string.hello);
+```
+Check out [StringCare library](https://github.com/StringCare/AndroidLibrary) repository for more information.
 
 #### Gradle Console Output Example
 ```
