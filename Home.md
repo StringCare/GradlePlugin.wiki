@@ -6,9 +6,7 @@
  
 #### [Home](https://github.com/StringCare/GradlePlugin/wiki)
 
-#### [What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
-
-#### [Wiki Library](https://github.com/StringCare/AndroidLibrary/wiki)
+#### [What is StringCare](https://github.com/StringCare/GradlePlugin/wiki/What-is-StringCare)
 
 #### [Plugin Implementation](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Implementation)
 
@@ -16,6 +14,4 @@
 
 #### [Plugin Obfuscation](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation)
 
-#### [Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
-
-#### [Limitations](https://github.com/StringCare/AndroidLibrary/wiki/Limitations)
+#### [Wiki Library](https://github.com/StringCare/AndroidLibrary/wiki)
