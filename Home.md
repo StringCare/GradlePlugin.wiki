@@ -10,7 +10,7 @@
 
 #### [Wiki Library](https://github.com/StringCare/AndroidLibrary/wiki)
 
-#### [Plugin Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Library-Implementation)
+#### [Plugin Implementation](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Implementation)
 
 #### [Plugin Configuration](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
 
