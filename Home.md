@@ -2,9 +2,19 @@
 
 <h3 align="center" style="margin-bottom:30px" vspace="20">StringCare Gradle Plugin</h3>
  
-.
- 
-.
+#### [Home](https://github.com/StringCare/GradlePlugin/wiki)
+
+#### [What is StringCare](https://github.com/StringCare/AndroidLibrary/wiki/What-is-StringCare)
+
+#### [Wiki Library](https://github.com/StringCare/AndroidLibrary/wiki)
+
+#### [Plugin Implementation](https://github.com/StringCare/AndroidLibrary/wiki/Library-Implementation)
+
+#### [Plugin Configuration](https://github.com/StringCare/AndroidLibrary/wiki/Library-Usage)
+
+#### [Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
+
+#### [Limitations](https://github.com/StringCare/AndroidLibrary/wiki/Limitations)
  
 [1. Implementation](https://github.com/StringCare/GradlePlugin/wiki/Implementation)
 
@@ -12,7 +22,7 @@
 
 [3. Configuration](https://github.com/StringCare/GradlePlugin/wiki/Configuration)
   
-StringCare is a group of packages that helps to hide strings of curious developers.
+StringCare is a group of packages that help to hide strings of curious developers.
 
 Here you can find all information about the Gradle plugin which encrypts your string resources before your APK is compiled.
  
