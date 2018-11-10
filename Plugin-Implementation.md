@@ -1,7 +1,7 @@
-In project's `build.gradle` file:
+Add this lines in the `build.gradle` file located in your project's root-level:
 ```groovy
 buildscript {
-    ext.stringcare_version = '0.7'
+    ext.stringcare_version = '0.9'
     repositories {
         jcenter()
     }
