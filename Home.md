@@ -4,8 +4,6 @@
 
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
  
-#### [Home](https://github.com/StringCare/GradlePlugin/wiki)
-
 #### [What is StringCare](https://github.com/StringCare/GradlePlugin/wiki/What-is-StringCare)
 
 #### [Plugin Implementation](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Implementation)
