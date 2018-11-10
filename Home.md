@@ -19,9 +19,3 @@
 #### [Publish APK](https://github.com/StringCare/AndroidLibrary/wiki/Publish-APK)
 
 #### [Limitations](https://github.com/StringCare/AndroidLibrary/wiki/Limitations)
- 
-StringCare is a group of tools that help to hide strings of curious developers.
-
-Here you can find all information about the Gradle plugin which encrypts your string resources before your APK is compiled.
- 
-> Every APK (except DexGuard compiled) can be unpacked and inspected in order to find strings, which aren't obfuscated by ProGuard (from DexGuard creators)
