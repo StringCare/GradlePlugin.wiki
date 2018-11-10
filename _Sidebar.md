@@ -1,7 +1,11 @@
 #### [Home](https://github.com/StringCare/GradlePlugin/wiki)
 
-[1. Implementation](https://github.com/StringCare/GradlePlugin/wiki/Implementation)
+#### [What is StringCare](https://github.com/StringCare/GradlePlugin/wiki/What-is-StringCare)
 
-[2. Encrypt](https://github.com/StringCare/GradlePlugin/wiki/Encrypt)
+#### [Plugin Implementation](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Implementation)
 
-[3. Configuration](https://github.com/StringCare/GradlePlugin/wiki/Configuration)
+#### [Plugin Configuration](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Configuration)
+
+#### [Plugin Obfuscation](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation)
+
+#### [Wiki Library](https://github.com/StringCare/AndroidLibrary/wiki)
