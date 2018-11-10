@@ -1,4 +1,4 @@
-StringCare will encrypt all string tags with `hidden="true"` as attribute.
+StringCare will obfuscate all string tags with `hidden="true"` as attribute.
 ```xml
 <resources>
     <string name="app_name">StringObfuscator</string>
@@ -6,11 +6,11 @@ StringCare will encrypt all string tags with `hidden="true"` as attribute.
     <string name="test_a" hidden="true">%1$s (%2$d)</string>
 </resources>
 ```
-Get encrypted resources by calling:
+Get obfuscated strings resources by calling:
 ```java
 String decrypted = SC.getString(R.string.hello);
 ```
-Check out [StringCare library](https://github.com/StringCare/AndroidLibrary) repository for more information.
+> Check out [StringCare Android Library](https://github.com/StringCare/AndroidLibrary) repository for more information.
 
 #### Gradle Console Output Example
 ```
@@ -31,7 +31,7 @@ Check out [StringCare library](https://github.com/StringCare/AndroidLibrary) rep
 ...
 ```
     
-Plugin won't work if there is no config defined for the selected variant:
+The plugin won't work if there is no config defined for the selected variant:
 ```bash
 ...
 :app:mergeReleaseResources
