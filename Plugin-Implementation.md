@@ -1,4 +1,4 @@
-Add this lines in the `build.gradle` file located in your project's root-level:
+Add these lines in the `build.gradle` file located in your project's root-level:
 ```groovy
 buildscript {
     ext.stringcare_version = '0.9'
@@ -11,6 +11,6 @@ buildscript {
 }
 apply plugin: StringCare
 ```
-StringCare plugin (Gradle plugin) must work with the same version of [StringCare library](https://github.com/StringCare/AndroidLibrary) (Android dependency) that's why version is defined in the global var `ext.stringcare_version`. If some update is released, just change this var.
+StringCare plugin (Gradle plugin) must work with the same version of [StringCare library](https://github.com/StringCare/AndroidLibrary) (Android dependency) that's why the version is defined in the global var `ext.stringcare_version`. If some update is released, just change this var.
 
-> If you are using variants, I recommend you to check out [configuration page](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation) for read multiple directories, default configuration could be insufficient.
+> If you are using variants, I recommend you to check out [configuration page](https://github.com/StringCare/GradlePlugin/wiki/Plugin-Obfuscation) for reading multiple directories, default configuration could be insufficient.
